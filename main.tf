@@ -20,7 +20,7 @@ resource "aws_vpc" "clc_vpc" {
   instance_tenancy = "default"
 
   tags = {
-    Name = "${var.vpc_name}_${var.env}"
+    Name = "cicd-terraform-vpc"
   }
 }
 
